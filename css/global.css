@@ -1,0 +1,96 @@
+/* Mise en forme general du site */
+
+body{
+    font-family: Arial, Helvetica, Verdana, sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+    font-stretch: normal;
+    font-variant: normal;
+    background-color: antiquewhite;
+    margin: 0;
+}
+
+/* Fin mise en forme general du site */
+
+/* Début mise en forme du menu */
+
+#menu{
+    font-family: Verdana, Tahoma, sans-serif;
+    font-size: 1.2em;  
+    margin: 20px; 
+}
+
+/* Fin mise en forme du menu */
+
+/* Début mise en forme des liens menu */
+
+a:link{
+    display: block;
+    margin: 8px; 
+    cursor: pointer; 
+    color: blue;  
+}
+
+a:visited{ color: violet;}
+a:focus{ color: green}
+a:active{ color: coral;}
+a:hover{color: maroon; text-decoration: none;}
+
+/* Fin mise en forme des liens menu */
+
+/* Début mise en forme du titre principal */
+
+
+h1{
+    font-family: Arial, 'Times New Roman', sans-serif;
+    font-variant: small-caps;
+    text-align: center;
+    border: 5px double magenta;
+    padding: 0.5em;
+    background-color: aquamarine;
+    text-shadow: 2px 2px 0 white, 3px 3px 0 gray, -6px 6px 3px gray;
+       
+}
+
+/* Fin mise en forme du titre principal */
+
+/* Début mise en forme corps page */
+
+
+#corps-page{
+    border: 1px solid black;
+    margin: 40px auto;
+    width: 500px;
+    padding: 15px;
+    background-color: aliceblue;
+}
+
+/* Fin mise en forme corps page */
+
+/* Début mise en forme p */
+
+p{text-align: justify;}
+
+/* Fin mise en forme p */
+
+
+/* Début mise en forme para */
+
+#para1, #para2, #para3, #para4, #para5{ padding-top: 20px;}
+
+/* Fin mise en forme para */
+
+/* Début mise en forme para target */
+
+#para1:target, #para2:target, #para3:target, #para4:target, #para5:target{
+    border-bottom: 1px solid red;
+ }
+
+ /* Fin mise en forme para target */
+
+ /* Début mise en forme span */
+
+ .inline-block{display: inline-block;}
+
+  /* Fin mise en forme  span */
+
